@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: "iam_service"
+  mvc:
+    servlet:
+      path: /
+

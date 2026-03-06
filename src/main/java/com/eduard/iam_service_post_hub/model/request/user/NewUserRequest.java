@@ -1,0 +1,26 @@
+package com.eduard.iam_service_post_hub.model.request.user;
+
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class NewUserRequest {
+
+    @NotBlank(message = "User cannot be empty")
+    @Size(max = 30)
+    private String username;
+
+    @NotBlank(message = "Password cannot be empty")
+    @Size(max = 50)
+    private String password;
+
+    @NotBlank(message = "Email cannot be empty")
+    @Size(max = 50)
+    private String email;
+
+}
